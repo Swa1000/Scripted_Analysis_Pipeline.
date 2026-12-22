@@ -1,0 +1,27 @@
+DNA SEQUENCE ANALYSIS REPORT
+========================================
+
+Sequence ID: sequence_1
+Length: 20
+A: 5
+T: 5
+G: 6
+C: 4
+GC Content: 50.0%
+----------------------------------------
+Sequence ID: Sequence_2
+Length: 16
+A: 3
+T: 4
+G: 5
+C: 4
+GC Content: 56.25%
+----------------------------------------
+Sequence ID: Sequence_3
+Length: 16
+A: 4
+T: 4
+G: 4
+C: 4
+GC Content: 50.0%
+----------------------------------------

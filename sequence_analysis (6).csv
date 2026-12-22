@@ -1,0 +1,4 @@
+Sequence_ID,Length,A,T,G,C,GC_Content
+sequence_1,20,5,5,6,4,50.0
+Sequence_2,16,3,4,5,4,56.25
+Sequence_3,16,4,4,4,4,50.0
